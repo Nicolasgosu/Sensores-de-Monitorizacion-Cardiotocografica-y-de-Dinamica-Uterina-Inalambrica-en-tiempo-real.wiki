@@ -21,11 +21,11 @@ Contractura: es un estado en el cual el útero sufre trastornos vinculados con s
 
 EI TGD inicia en el marcapasos, nace en el fondo del útero y se propaga en forma descendente. El TGD es indispensable para la dilatación. El útero posee marcapasos los de mayor importancia están en los ángulos corneales ya que serán los que propaguen la onda, la cual viaja a 2 cm por segundo. Es recomendable que la onda inicie en un solo marcapaso, si inicia en más se puede generar una incardinación. Sus tres pilares son:  
 
-Propagación: Descendente 
+1. Propagación: Descendente 
 
-Intensidad: 25-45 mmHg 
+1. Intensidad: 25-45 mmHg 
 
-Duración: 60-90 seg 
+1. Duración: 60-90 seg 
 
 ### Clases de contracciones 
 
