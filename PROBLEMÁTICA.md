@@ -9,6 +9,36 @@ El control externo de la frecuencia cardíaca fetal emplea un dispositivo para e
 Un transductor de ultrasonido colocado sobre el abdomen de la madre lleva los sonidos del corazón del feto a una computadora. La frecuencia y el patrón del corazón del feto se muestran en la pantalla de la computadora y se imprimen en un papel gráfico especial. 
 
 ## La dinámica uterina  
+Al final del embarazo, la fibra muscular uterina alcanza su total madurez y se produce sobre ella una serie de fenómenos químicos como la unión de actina y miosina para formar una proteína contráctil actinomiosina y se deposita en grandes cantidades en el fondo uterino, la cual en presencia de magnesio y fósforo se convierte en el agente productor de la contracción. Durante el tiempo en que se encuentra en contracción pierde energía y se relaja. 
+
+Tétano incompleto: estado de contracción permanente, que se interrumpe por sacudidas cada vez más aisladas. 
+
+Tétano completo: cuando los estímulos persisten y no hay des-contracción que de no corregirlo llega a la contractura. 
+
+Contractura: es un estado en el cual el útero sufre trastornos vinculados con su metabolismo, produciendo perdida del equilibrio biológico. La contractura es de carácter sostenido e ineficaz. 
+
+### La triple gradiente descendente (TGD) 
+
+EI TGD inicia en el marcapasos, nace en el fondo del útero y se propaga en forma descendente. El TGD es indispensable para la dilatación. El útero posee marcapasos los de mayor importancia están en los ángulos corneales ya que serán los que propaguen la onda, la cual viaja a 2 cm por segundo. Es recomendable que la onda inicie en un solo marcapaso, si inicia en más se puede generar una incardinación. Sus tres pilares son:  
+
+Propagación: Descendente 
+
+Intensidad: 25-45 mmHg 
+
+Duración: 60-90 seg 
+
+### Clases de contracciones 
+
+* Tipo A o Alvarez y Caldeiro: Presentes en las primeras etapas del embarazo hasta la semana 32, de poca intensidad y fecuencia, entre 2 y 4 mmHg. Su función es el de ayudar al intercambio útero-placentario. 
+
+* Tipo B o Braxton Hicks: Aumentan de frecuencia e intensidad a medida que se acerca el parto, intensidad de 10-15 mmHg y de frecuencia de entre 1 a 10 min. Su función es la de preparar el canal del parto para la dilatación. 
+
+En el contexto de un embarazo de alto riesgo, la capacidad de monitorear y predecir el inicio del trabajo de parto es de suma importancia para la toma de decisiones clínicas oportunas y adecuadas. El uso de un transductor, como parte de un sistema de monitorización fetal electrónica, permite medir las contracciones uterinas y la actividad cardíaca fetal. Tradicionalmente, este tipo de monitoreo se ha realizado mediante dispositivos alámbricos que pueden limitar la movilidad de la gestante y que requieren su permanencia en el hospital. 
+
+En el ámbito moderno, un transductor inalámbrico que se conecta a internet puede ofrecer ventajas significativas. Estos dispositivos, conocidos como monitores de tocografía inalámbricos, no solo aumentan el confort de la mujer al permitir una mayor libertad de movimiento, sino que también posibilitan el seguimiento remoto de las contracciones uterinas en tiempo real. Esto es especialmente relevante en casos donde el desplazamiento al hospital es complicado o se busca minimizar el tiempo de estancia hospitalaria por cuestiones de comodidad o para reducir el riesgo de infecciones nosocomiales. 
+
+La conexión a internet permite que los datos recogidos por el transductor sean accesibles al equipo de atención médica de manera inmediata, facilitando la posibilidad de una intervención temprana y dirigida en caso de que las contracciones indiquen el inicio de un trabajo de parto prematuro o de un parto que requiere atención especial. Este tipo de monitoreo es vital para programar una cesárea de manera oportuna si el parto natural presenta riesgos para la madre o el feto. 
+## Resumen
 <html>
 <body>
 <!--StartFragment--><div class="OutlineElement Ltr SCXW248111467 BCX0" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow: visible; cursor: text; clear: both; position: relative; direction: ltr; color: rgb(0, 0, 0); font-family: &quot;Segoe UI&quot;, &quot;Segoe UI Web&quot;, Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><p class="Paragraph SCXW248111467 BCX0" paraid="1739402094" paraeid="{57d365ca-f159-4fcb-8fa8-423a857647b4}{193}" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow-wrap: break-word; white-space: pre-wrap; font-weight: normal; font-style: normal; vertical-align: baseline; font-kerning: none; background-color: transparent; color: windowtext; text-align: left; text-indent: 0px;"><span class="EOP SCXW248111467 BCX0" data-ccp-props="{&quot;201341983&quot;:0,&quot;335559739&quot;:160,&quot;335559740&quot;:259}" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; font-size: 12pt; line-height: 20.5042px; font-family: Calibri, Calibri_EmbeddedFont, Calibri_MSFontService, sans-serif; color: rgb(0, 0, 0);"> </span></p></div><div class="OutlineElement Ltr SCXW248111467 BCX0" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow: visible; cursor: text; clear: both; position: relative; direction: ltr; color: rgb(0, 0, 0); font-family: &quot;Segoe UI&quot;, &quot;Segoe UI Web&quot;, Arial, Verdana, sans-serif; font-size: 12px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(255, 255, 255); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><div class="TableContainer Ltr SCXW248111467 BCX0" style="margin: 2px 0px 2px -5px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; overflow: visible; position: relative; display: flex; justify-content: flex-start;"><div id="{eedadb08-c91c-4932-b7e8-8dcadf1c8aae}{152}" class="WACAltTextDescribedBy SCXW248111467 BCX0" aria-hidden="true" style="margin: 0px; padding: 0px; user-select: text; -webkit-user-drag: none; -webkit-tap-highlight-color: transparent; position: absolute; visibility: hidden; z-index: -100;"></div>
