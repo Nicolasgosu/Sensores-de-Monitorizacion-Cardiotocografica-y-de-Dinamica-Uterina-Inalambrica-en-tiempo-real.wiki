@@ -135,5 +135,20 @@ Seguridad: Implementar protocolos de seguridad para asegurar la transmisión de 
 |---|---|
 |**Uso:** Este sensor se emplea para medir la frecuencia cardíaca fetal. |**Uso:** Este dispositivo se usa para monitorear las contracciones uterinas. |
 |**Funcionamiento:** El transductor emite ondas de ultrasonido que rebotan en el corazón del feto. Las ondas son reflejadas de vuelta al sensor, y los cambios en la frecuencia de estas ondas reflejadas (efecto Doppler) se utilizan para calcular la frecuencia cardíaca.|**Funcionamiento:** El tocotransductor mide la tensión de la pared abdominal, que cambia durante las contracciones uterinas. No mide la presión intrauterina directamente, sino que detecta el endurecimiento del abdomen como un indicativo de la contracción. |
+|**Tipo de Señal:** El transductor convierte las ondas de ultrasonido reflejadas en una señal eléctrica que se puede visualizar y monitorizar. |**Tipo de Señal:** El sensor convierte la fuerza mecánica de la tensión de la pared abdominal en una señal eléctrica que se correlaciona con la frecuencia y duración de las contracciones uterinas.|
+|**Frecuencia de operación:** 2-8 MHz para aplicaciones obstétricas.  |**Rango de presión:** Capaz de detectar desde la presión mínima hasta las contracciones uterinas más intensas. |
+|**Potencia de salida:** Limitada para uso obstétrico, típicamente <100 mW/cm² para evitar efectos térmicos en el feto. |**Rango de presión:** Capaz de detectar desde la presión mínima hasta las contracciones uterinas más intensas. |
+|**Sensibilidad:** Capacidad de detectar flujos sanguíneos bajos y con alta resolución. |**Sensibilidad y precisión:** Alta para detectar incluso contracciones leves. |
+|**Dimensiones:** Lo suficientemente pequeño para ser colocado sobre el abdomen de la mujer embarazada. | |
 
 
+Las especificaciones técnicas mencionadas para el transductor de ultrasonido Doppler y el tocotransductor no provienen de una fuente específica, sino que son valores generales basados en el conocimiento común de la tecnología médica hasta la fecha. 
+
+## Componentes del diseño
+|DESCRIPCIÓN|ILUSTRACIÓN|
+|---|---|
+|ESP32: Un microcontrolador con Wi-Fi integrado que manejará la adquisición de datos, el procesamiento y la comunicación inalámbrica. |![ESP32](https://digitalcodesign.com/web/image/product.template/6563/image_256/%5B00028431%5D%20Placa%20de%20desarrollo%20Lolin%20D32%20Pro%2016MB%20Flash%20ESP32?unique=a57832e)|
+|Conectividad: Wi-Fi 802.11 b/g/n, Bluetooth v4.2 BR/EDR y BLE. |![Router](https://www.computerssalejalapa.com/web/image/product.template/3770/image_256/%5BNCR-N301%5D%20Router%20Inal%C3%A1mbrico%20Nexxt%20Nebula%20301Plus?unique=2b6de19)|
+|Batería: Debe ser de larga duración y recargable, con un sistema de manejo de energía eficiente. |![Batera de litio ](https://www.starx.com.ar/web/image/product.template/4344/image_256)|
+|Carcasa: Diseñada con un material biocompatible, resistente al agua y fácil de desinfectar. (Hecho en impresora 3D) |![generic case](https://media.printables.com/media/prints/495479/images/4035537_ea1b7d85-429b-4b51-ad34-502c4426ec2b/thumbs/inside/1280x960/jpg/850816c44e8a8e0dde7b85d551712ea4_display_large_495479.webp)|
+|Software de procesamiento de señales: Para analizar las señales Doppler y de presión, detectar los latidos del corazón fetal y las contracciones uterinas. El doctor se puede conectar por red local o vpn en caso de estar  |<img width="1545" alt="interface figma auto" src="https://github.com/Nicolasgosu/Sensor-de-Monitorizacion-Cardiotocografica-y-de-Dinamica-Uterina-Inal-mbrica-en-tiempo-real/assets/71670329/a062a201-9544-4027-8dbd-10aacc1d15bb">|
