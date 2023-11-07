@@ -1,1 +1,0 @@
-Bienvenidos a Sensor de Monitorización Cardiotocográfica y de Dinámica Uterina Inalámbrica en tiempo real wiki!
