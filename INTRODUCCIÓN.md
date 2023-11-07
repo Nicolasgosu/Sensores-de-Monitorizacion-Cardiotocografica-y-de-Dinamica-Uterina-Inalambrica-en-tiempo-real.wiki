@@ -4,7 +4,7 @@ En todos los procesos gestacionales, se evidencia una notable disparidad, susten
 
 Es fundamental modernizar la salud materna en la fase preconcepcional para potenciar los desenlaces perinatales. 
 
-## Pregunta de investigacion
-> _¿Cómo se pueden reducir las complicaciones en el diagnóstico de un embarazo de alto riesgo y del feto durante el trabajo de parto en hospitales Latinoamericanos utilizando tecnologías 4.0?_
+## Pregunta de investigación
+> _¿Cómo se pueden reducir las complicaciones en el diagnóstico de un embarazo de alto riesgo y del feto durante el trabajo de parto en hospitales Latinoamericanos utilizando tecnologías 4.0?_1
 ## Objetivo
-> _Plantear el diseño de una solución apoyada en las tecnologías 4.0 para mejorar la monitorización remota de la embarazada de alto riesgo y del feto durante  el trabajo de parto en hospitales de América Latina._ 
+> _Plantear el diseño de una solución apoyada en las tecnologías 4.0 para mejorar la monitorización remota de la embarazada de alto riesgo y del feto durante  el trabajo de parto en hospitales de América Latina._ 1
